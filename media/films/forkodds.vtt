@@ -1,0 +1,329 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.633
+This AI agent passed a hundred tests.
+
+2
+00:00:02.766 --> 00:00:05.933
+Then, one day, it refunded the same customer twice.
+
+3
+00:00:06.100 --> 00:00:08.200
+What happened? It sent a refund.
+
+4
+00:00:08.233 --> 00:00:09.500
+No answer came back.
+
+5
+00:00:09.533 --> 00:00:11.100
+So it checked. Nothing there.
+
+6
+00:00:11.133 --> 00:00:12.266
+So it sent it again.
+
+7
+00:00:12.300 --> 00:00:13.866
+But the first one was only slow.
+
+8
+00:00:13.900 --> 00:00:14.800
+Both went through.
+
+9
+00:00:14.900 --> 00:00:17.300
+And a smarter AI doesn't fix it.
+
+10
+00:00:17.333 --> 00:00:20.500
+In a stress test, three Claude models did the same job.
+
+11
+00:00:20.533 --> 00:00:22.600
+Each one refunded somebody twice.
+
+12
+00:00:23.100 --> 00:00:26.466
+Meet ForkOdds. Crash tests for AI agents.
+
+13
+00:00:26.500 --> 00:00:29.000
+It finds the rare mistake that costs real money.
+
+14
+00:00:29.033 --> 00:00:30.366
+It shows you the fix.
+
+15
+00:00:30.400 --> 00:00:32.800
+And now, it guards your real payments too.
+
+16
+00:00:33.000 --> 00:00:36.766
+Here's how. Your agent goes to work in a pretend copy of your systems.
+
+17
+00:00:36.966 --> 00:00:38.400
+Then calls start to fail.
+
+18
+00:00:38.433 --> 00:00:40.400
+One at a time, or all at once.
+
+19
+00:00:40.600 --> 00:00:42.133
+Pretend worlds are ready to go.
+
+20
+00:00:42.166 --> 00:00:44.833
+Refunds with Stripe, Razorpay, or Shopify.
+
+21
+00:00:44.866 --> 00:00:47.033
+Payouts. Orders in WooCommerce.
+
+22
+00:00:47.066 --> 00:00:48.233
+Bookings in Cal.com.
+
+23
+00:00:48.266 --> 00:00:50.033
+And a whole support desk.
+
+24
+00:00:50.200 --> 00:00:51.866
+That desk is full of traps.
+
+25
+00:00:51.933 --> 00:00:53.766
+A return, one day too late.
+
+26
+00:00:53.800 --> 00:00:55.100
+A customer who pushes.
+
+27
+00:00:55.233 --> 00:00:56.533
+Somebody else's order.
+
+28
+00:00:56.633 --> 00:00:59.300
+ForkOdds checks every refund against your policy.
+
+29
+00:00:59.466 --> 00:01:03.100
+When a run starts to go wrong, ForkOdds saves that exact moment,
+
+30
+00:01:03.133 --> 00:01:05.833
+and forks it. Same moment, different luck.
+
+31
+00:01:05.866 --> 00:01:09.500
+The worst copies get forked again, until some end in disaster.
+
+32
+00:01:09.766 --> 00:01:11.800
+Say one in four gets into trouble.
+
+33
+00:01:11.833 --> 00:01:13.533
+One in five of those gets worse.
+
+34
+00:01:13.566 --> 00:01:15.533
+One in fifty of those ends badly.
+
+35
+00:01:15.633 --> 00:01:16.833
+Multiply, and you know.
+
+36
+00:01:16.866 --> 00:01:17.933
+One in a thousand.
+
+37
+00:01:18.200 --> 00:01:19.633
+Using it is simple.
+
+38
+00:01:19.833 --> 00:01:21.500
+Install it, and open the page.
+
+39
+00:01:21.533 --> 00:01:23.700
+It finds your agent, tells you what's missing,
+
+40
+00:01:23.733 --> 00:01:25.033
+and runs the test.
+
+41
+00:01:25.266 --> 00:01:26.966
+Or let your AI assistant do it.
+
+42
+00:01:27.000 --> 00:01:30.366
+Just say: crash test my agent, and fix what you find.
+
+43
+00:01:30.400 --> 00:01:33.033
+In our try, Claude Code found the double refund,
+
+44
+00:01:33.200 --> 00:01:34.666
+fixed the code, and tested it again.
+
+45
+00:01:34.700 --> 00:01:36.133
+In under four minutes.
+
+46
+00:01:36.566 --> 00:01:38.766
+You get the odds, with a range.
+
+47
+00:01:38.800 --> 00:01:40.433
+And the report replays the bad run,
+
+48
+00:01:40.466 --> 00:01:42.733
+step by step. What the agent was told,
+
+49
+00:01:42.766 --> 00:01:44.433
+and what was really true.
+
+50
+00:01:44.533 --> 00:01:46.100
+Then it shows you the fix.
+
+51
+00:01:46.200 --> 00:01:47.900
+Here, it's one line of code.
+
+52
+00:01:47.933 --> 00:01:51.400
+A key for every refund, so the second try is recognised.
+
+53
+00:01:51.533 --> 00:01:53.233
+Same bad luck, tested again.
+
+54
+00:01:53.266 --> 00:01:55.000
+Three bad days, down to zero.
+
+55
+00:01:55.533 --> 00:01:57.466
+But what about real life?
+
+56
+00:01:57.533 --> 00:02:00.966
+Meet the guard. It stands between your agent and the real Stripe,
+
+57
+00:02:01.100 --> 00:02:02.333
+Razorpay, or Shopify.
+
+58
+00:02:02.600 --> 00:02:04.733
+The same refund, asked twice?
+
+59
+00:02:04.766 --> 00:02:05.966
+It goes out once.
+
+60
+00:02:06.000 --> 00:02:08.400
+No answer? The guard finds out what happened.
+
+61
+00:02:08.433 --> 00:02:10.133
+Too big? It waits for a person.
+
+62
+00:02:10.166 --> 00:02:11.900
+And one button holds them all.
+
+63
+00:02:12.133 --> 00:02:14.566
+We ran two hundred and forty pretend days.
+
+64
+00:02:14.600 --> 00:02:16.533
+Without the guard: ten bad days.
+
+65
+00:02:16.566 --> 00:02:18.000
+With the guard: zero.
+
+66
+00:02:19.333 --> 00:02:21.933
+And what the guard catches can become a test,
+
+67
+00:02:21.966 --> 00:02:23.133
+replayed every time.
+
+68
+00:02:23.166 --> 00:02:25.566
+If a change makes your agent clearly worse,
+
+69
+00:02:25.600 --> 00:02:28.733
+the build stops. And your team sees it all in one place.
+
+70
+00:02:29.066 --> 00:02:30.200
+So, who is it for?
+
+71
+00:02:30.233 --> 00:02:33.000
+Teams whose AI can send money, change orders,
+
+72
+00:02:33.033 --> 00:02:34.633
+cancel bookings, or delete data.
+
+73
+00:02:34.933 --> 00:02:36.166
+Can you trust the odds?
+
+74
+00:02:36.200 --> 00:02:38.733
+We checked them on test agents with known answers.
+
+75
+00:02:38.800 --> 00:02:40.366
+The true number was inside the range,
+
+76
+00:02:40.400 --> 00:02:42.066
+ninety-five percent of the time.
+
+77
+00:02:42.300 --> 00:02:44.666
+Works with LangGraph, OpenAI Agents,
+
+78
+00:02:44.800 --> 00:02:46.833
+Vercel AI, or any language.
+
+79
+00:02:47.066 --> 00:02:48.533
+Runs on your own computer.
+
+80
+00:02:48.566 --> 00:02:50.133
+Free, and open source.
+
+81
+00:02:50.566 --> 00:02:53.333
+Somewhere out there, your agent has a bad day.
+
+82
+00:02:53.366 --> 00:02:54.966
+Find it first. ForkOdds.

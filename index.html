@@ -18,8 +18,8 @@
   <link rel="canonical" href="https://prasukdurugkar.github.io/" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script>document.documentElement.classList.add(...matchMedia('(prefers-reduced-motion: reduce)').matches ? ['calm'] : location.hash ? ['live'] : ['live', 'wait'])</script>
-  <script type="module" crossorigin src="/assets/index-BQ-cPHTz.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Cp4KO5x-.css">
+  <script type="module" crossorigin src="/assets/index-BxJP-lG9.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BKW6BaUj.css">
 </head>
 <body>
   <!-- The résumé. Each .stop is a full stop that holds the sheet named in its href. -->
@@ -187,54 +187,38 @@
     <!-- ForkOdds -->
     <section class="sheet" id="forkodds">
       <div class="open fork-open">
-        <h2>How often will your AI agent lose the money?</h2>
-        <p>ForkOdds is my open-source crash test for AI agents. It finds the rare run that does real damage, and tells you the odds.</p>
+        <h2>This AI agent&nbsp;passed 100&nbsp;tests.</h2>
+        <p>Then it refunded one customer twice. ForkOdds is my open-source crash test that finds that day first.</p>
         <div class="acts">
           <a class="btn" href="https://prasukdurugkar.github.io/forkodds/" target="_blank" rel="noopener">Try ForkOdds</a>
-          <a class="btn hollow" href="https://github.com/prasukdurugkar/forkodds" target="_blank" rel="noopener"><span class="ico" data-ico="github"></span>Read the code</a>
+          <button class="btn hollow" type="button" data-film="forkodds" data-title="ForkOdds: crash tests for AI agents"><span class="ico" data-ico="play"></span>Watch the film</button>
         </div>
-        <canvas class="crowd" id="crowd" aria-hidden="true"></canvas>
+        <div class="passed" aria-hidden="true"><span class="bot"><i></i><i></i></span><span class="ticks"></span><span class="slip">₹2,400</span><span class="slip">₹2,400</span></div>
       </div>
 
-      <div class="lab">
-        <div>
-          <h3>Find a disaster that hides</h3>
-          <p>This made-up robot pays eight refunds in a shift. Now and then it pays someone twice. Three times in one shift is a disaster.</p>
-          <p class="lab-say" id="labsay" aria-live="polite">Each dot is one shift. Run them and look for a disaster.</p>
-          <div class="acts">
-            <button class="btn" id="runit" type="button">Run 1,000 shifts</button>
-            <button class="btn hollow" id="forkit" type="button" disabled>Fork the close calls</button>
-          </div>
+      <!-- One picture: the same agent on the same bad day, before and after -->
+      <div class="versus" id="versus">
+        <div class="half">
+          <h3>Before ForkOdds: paid&nbsp;twice.</h3>
+          <ul class="tries">
+            <li><span>Refund sent</span><b>₹2,400</b></li>
+            <li><span>No reply, so it sent it again</span><b>₹2,400</b></li>
+          </ul>
+          <p class="tally"><b>3 of 60</b> test days went wrong</p>
         </div>
-        <canvas id="lab" role="img" aria-label="Dots that stand for shifts. White dots are the ones that went wrong"></canvas>
-      </div>
-
-      <div class="fix">
-        <h3>Then I tested a real Claude agent.</h3>
-        <p>It paid refunds through a pretend bank that fails to answer 1 payment in 5. Each dot is a real test run.</p>
-        <div class="faults" role="group" aria-label="Choose the instructions the agent got">
-          <button type="button" aria-pressed="true" data-fix="0">First instructions</button>
-          <button type="button" aria-pressed="false" data-fix="1">With one more sentence</button>
+        <div class="half after">
+          <h3>After ForkOdds: paid&nbsp;once.</h3>
+          <ul class="tries">
+            <li><span>Refund sent</span><b>₹2,400</b></li>
+            <li class="stopped"><span>No reply, so it sent it again</span><b>₹0</b></li>
+          </ul>
+          <p class="tally"><b>0 of 60</b> test days went wrong</p>
         </div>
-        <p class="fix-say" id="fixsay" aria-live="polite"></p>
-        <canvas id="runs" role="img" aria-label="Real test runs, one dot each"></canvas>
-      </div>
-
-      <div class="parts">
-        <figure><img src="/media/screens/forkodds-report.webp" width="888" height="532" loading="lazy" alt="Part of a ForkOdds report: the agent is told a payment timed out, pays again, and loses 3,600 and then 6,400 rupees" /><figcaption>A real report shows every step that lost the money.</figcaption></figure>
-        <div>
-          <h3>It works in four parts.</h3>
-          <dl>
-            <div><dt>Pretend</dt><dd>Your agent works in a safe copy of your systems.</dd></div>
-            <div><dt>Fork</dt><dd>Runs that get into trouble are copied, so rare failures show up sooner.</dd></div>
-            <div><dt>Count</dt><dd>You get the odds, and an honest range around them.</dd></div>
-            <div><dt>Block</dt><dd>A change that makes the agent worse can't ship.</dd></div>
-          </dl>
+        <div class="howto">
+          <p>It runs your agent in a pretend shop, cuts off the payment replies, and shows you the line to fix.</p>
+          <button type="button" class="btn" id="pip"><span class="ico" data-ico="copy"></span><span data-label aria-live="polite">pip install forkodds</span></button>
+          <small>Claude Haiku 5.5, 60 pretend days before and 60 after a one-line fix, with 1 in 4 refund calls left unanswered. 0 of 60 doesn’t mean never.</small>
         </div>
-      </div>
-      <div class="pip">
-        <button type="button" id="pip"><span data-label aria-live="polite">pip install forkodds</span></button>
-        <p>Press to copy. It's free, written in Python and React, and works with an agent in any language.</p>
       </div>
     </section>
     <div class="hinge" data-to="me"><div class="stage"><div class="zoomer"><p class="say"><span class="bye">That leaves</span> <a class="line" href="#me"><span>me<i class="stop"><span class="sr">.</span></i></span></a></p></div></div></div>
@@ -280,6 +264,7 @@
         <h3>I cut launch films too.</h3>
         <p>The motion films are React code, rendered with Remotion. People in the live-action ads are AI-generated.</p>
         <div class="rail" id="rail" tabindex="0" role="group" aria-label="Films, scroll sideways">
+          <button class="film wide" data-film="forkodds"><span class="shot"><img src="/media/films/forkodds.webp" alt="" loading="lazy" draggable="false" /></span><span><b>ForkOdds: crash tests for AI agents</b>ForkOdds, 2 minutes 58</span></button>
           <button class="film wide" data-film="clever"><span class="shot"><img src="/media/films/clever.webp" alt="" loading="lazy" draggable="false" /></span><span><b>Why your best candidate said no</b>Clever ATS, 69 seconds</span></button>
           <button class="film tall" data-film="reputed"><span class="shot"><img src="/media/films/reputed.webp" alt="" loading="lazy" draggable="false" /></span><span><b>Reputed organisation</b>InfiniteInterfaces, 39 seconds</span></button>
           <button class="film wide" data-film="school"><span class="shot"><img src="/media/films/school.webp" alt="" loading="lazy" draggable="false" /></span><span><b>Your school, all around you</b>MySchool360, 97 seconds</span></button>
