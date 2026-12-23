@@ -18,8 +18,8 @@
   <link rel="canonical" href="https://prasukdurugkar.github.io/" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script>document.documentElement.classList.add(...matchMedia('(prefers-reduced-motion: reduce)').matches ? ['calm'] : location.hash ? ['live'] : ['live', 'wait'])</script>
-  <script type="module" crossorigin src="/assets/index-BxJP-lG9.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BKW6BaUj.css">
+  <script type="module" crossorigin src="/assets/index-BrtMK76x.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bmv21MQY.css">
 </head>
 <body>
   <!-- The résumé. Each .stop is a full stop that holds the sheet named in its href. -->
@@ -196,28 +196,44 @@
         <div class="passed" aria-hidden="true"><span class="bot"><i></i><i></i></span><span class="ticks"></span><span class="slip">₹2,400</span><span class="slip">₹2,400</span></div>
       </div>
 
-      <!-- One picture: the same agent on the same bad day, before and after -->
-      <div class="versus" id="versus">
-        <div class="half">
-          <h3>Before ForkOdds: paid&nbsp;twice.</h3>
-          <ul class="tries">
-            <li><span>Refund sent</span><b>₹2,400</b></li>
-            <li><span>No reply, so it sent it again</span><b>₹2,400</b></li>
-          </ul>
-          <p class="tally"><b>3 of 60</b> test days went wrong</p>
+      <!-- The mistake, and the fix: two screens from the ForkOdds website -->
+      <div class="fo fo-story" id="twice">
+        <svg class="fo-lines" viewBox="0 0 1920 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 860H500L900 480H2000" /><path d="M900 480 1180 200H2000" /><path d="M900 480 1100 660H2000" /><path d="M1180 200 1330 60H2000" /></svg>
+        <div class="fo-words">
+          <h3>Careful agents still pay&nbsp;twice</h3>
+          <ol>
+            <li>The agent sends a refund</li>
+            <li>No answer comes back</li>
+            <li>It checks, like a careful person</li>
+            <li>So it sends the refund again</li>
+            <li>Both go through <small>₹4,800 back for a ₹2,400 lamp. Nobody sees an error.</small></li>
+          </ol>
         </div>
-        <div class="half after">
-          <h3>After ForkOdds: paid&nbsp;once.</h3>
-          <ul class="tries">
-            <li><span>Refund sent</span><b>₹2,400</b></li>
-            <li class="stopped"><span>No reply, so it sent it again</span><b>₹0</b></li>
-          </ul>
-          <p class="tally"><b>0 of 60</b> test days went wrong</p>
+        <div class="fo-stage" aria-hidden="true">
+          <div class="fo-side"><span class="bot"><i></i><i></i></span><b>Your AI agent</b><span class="fo-thinks">Thinks it paid once</span></div>
+          <div class="fo-road"><i></i><i></i><i></i><span class="fo-late">No answer</span><span class="fo-note">Refund ₹2,400</span><span class="fo-note">None found</span><span class="fo-note">Refund ₹2,400</span></div>
+          <div class="fo-side"><span class="fo-bank" data-ico="bank"></span><b>The customer got</b><strong>₹4,800</strong></div>
         </div>
-        <div class="howto">
-          <p>It runs your agent in a pretend shop, cuts off the payment replies, and shows you the line to fix.</p>
-          <button type="button" class="btn" id="pip"><span class="ico" data-ico="copy"></span><span data-label aria-live="polite">pip install forkodds</span></button>
-          <small>Claude Haiku 5.5, 60 pretend days before and 60 after a one-line fix, with 1 in 4 refund calls left unanswered. 0 of 60 doesn’t mean never.</small>
+      </div>
+
+      <div class="fo fo-fix" id="oneline">
+        <svg class="fo-lines" viewBox="0 0 1920 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 860H500L900 480H2000" /><path d="M900 480 1180 200H2000" /><path d="M900 480 1100 660H2000" /><path d="M1180 200 1330 60H2000" /></svg>
+        <h3>A better model didn’t fix&nbsp;it. One line&nbsp;did.</h3>
+        <p class="fo-lead">I gave three Claude models the same refunds, on days when 1 in 4 refund calls got no answer. Each of the three paid somebody twice.</p>
+        <div class="fo-models">
+          <figure class="fo-model"><figcaption>Claude Haiku 5.5</figcaption><div class="fo-days" aria-hidden="true"></div><p><b>3</b> of 60 days</p></figure>
+          <figure class="fo-model"><figcaption>Claude Sonnet 5.6</figcaption><div class="fo-days" aria-hidden="true"></div><p><b>3</b> of 60 days</p></figure>
+          <figure class="fo-model"><figcaption>Claude Opus 5.6</figcaption><div class="fo-days" aria-hidden="true"></div><p><b>2</b> of 40 days</p></figure>
+        </div>
+        <div class="fo-code">
+          <pre><code><span>shop.payment.refund(</span><span>    payment_id,</span><span>    {"amount": amount},</span><span class="fo-added"><span>    headers={"X-Refund-Idempotency": <span class="fo-more">f"refund-{claim_id}"},</span></span></span><span>)</span></code></pre>
+          <div>
+            <button type="button" class="fo-switch" id="line">Add the line</button>
+            <div class="fo-says" aria-live="polite">
+              <p>Each try looks like a new refund, so Razorpay pays both.</p>
+              <p>Every try now carries the same key, so Razorpay knows the second one. Haiku ran 60 new days, and nobody was paid twice. That doesn’t prove never.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
